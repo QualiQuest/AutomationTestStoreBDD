@@ -1,0 +1,18 @@
+{
+  "browser": "chrome",
+  "tst-siteUrl": "https://automationteststore.com/", //lets assume theses is the details for tst environment
+  "tst-loginUsername": "Jennifer123",
+  "tst-loginPassword": "Jenny@testing26",
+  "dev-siteUrl": "https://automationteststore.com/",
+  "dev-loginUsername": "Jennifer123",
+  "dev-loginPassword": "Jenny@testing26",
+  "prod-siteUrl": "https://automationteststore.com/",
+  "prod-loginUsername": "Jennifer123",
+  "prod-loginPassword": "Jenny@testing26",
+  "stg-siteUrl": "https://automationteststore.com/",
+  "stg-loginUsername": "Jennifer123",
+  "stg-loginPassword": "Jenny@testing26",
+  "uat-siteUrl": "https://automationteststore.com/",
+  "uat-loginUsername": "Jennifer123",
+  "uat-loginPassword": "Jenny@testing26"
+}
