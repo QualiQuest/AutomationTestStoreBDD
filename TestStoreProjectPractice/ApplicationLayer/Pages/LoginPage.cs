@@ -36,7 +36,7 @@ namespace TestStoreProjectPractice.ApplicationLayer.Pages
 
             //var PathHelper = new PathHelper(); we dont need instance because its static (pathtoenvironment)
             
-            //reading the username and password with pointers from the runsettings to the json file
+            //text context helps reading the username and password with pointers from the runsettings to the json file
            // var pathToFile = PathHelper.GetPathToFile("EnvironmentVariables.json", @"FrameworkLayer/Resource");
             var loginUsername = VariableValueReader.ReadVariableValue(PathToFileVariableFileEnvironment, TestContext.Parameters["loginUsername"]);
             var loginPassword = VariableValueReader.ReadVariableValue(PathToFileVariableFileEnvironment, TestContext.Parameters["loginPassword"]);
